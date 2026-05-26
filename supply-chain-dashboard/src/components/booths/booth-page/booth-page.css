@@ -1,0 +1,145 @@
+.booth {
+    background-color: #4a1fa6;
+    color: white;
+    display: inline-block;
+    padding: 10px 25px 10px 90px;
+    border-radius: 4px;
+    font-size: 1.5rem;
+    position: relative;
+    right: 79px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* calendar area */
+
+.calendar-area {
+    background: white;
+    border-radius: 12px;
+    margin-top: 10px;
+    padding: 10px 80px 10px 80px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 89.6%;
+}
+
+.calendar-bar {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.calendar-btn {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.date-input {
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+/* booth area */
+
+.booth-area {
+    background: white;
+    border-radius: 12px;
+    margin-top: 10px;
+    padding: 10px 80px 10px 80px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+}
+
+/* =============================== */
+/* Booth Page Responsive Styling  */
+/* =============================== */
+
+@media (max-width: 1024px) {
+
+    .calendar-area,
+    .booth-area {
+        padding: 15px 40px;
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .admin-header {
+        text-align: center;
+    }
+
+    /* Booth label */
+    .booth {
+        padding: 10px 20px;
+        font-size: 1.2rem;
+        right: 0;
+        display: block;
+        margin: 10px auto;
+        text-align: center;
+    }
+
+    /* Calendar container */
+    .calendar-area {
+        padding: 15px 20px;
+        width: 100%;
+    }
+
+    /* Calendar bar buttons */
+    .calendar-bar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    /* Calendar popup */
+    .calendar-area>div {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    /* Switch container */
+    .dashboard-section div[style*="float"] {
+        float: none !important;
+        display: flex !important;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        margin-top: 15px;
+        position: static !important;
+    }
+
+    /* Booth table */
+    .booth-area {
+        padding: 15px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .admin-header {
+        text-align: center;
+    }
+
+    .booth {
+        font-size: 1rem;
+        padding: 8px 15px;
+    }
+
+    .calendar-area,
+    .booth-area {
+        padding: 12px;
+        border-radius: 8px;
+    }
+
+    .calendar-area input {
+        width: 100% !important;
+    }
+
+    button {
+        width: 100%;
+    }
+}
